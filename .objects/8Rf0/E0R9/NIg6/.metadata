@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome HTML Tables",
+  "Type": "Screen",
+  "Id": "NIg6PlR0-EK73gqxuR1X_g",
+  "Reference": "WCOp8dvnREum_90JNx18hg/NIg6PlR0-EK73gqxuR1X_g",
+  "ParentRef": "WCOp8dvnREum_90JNx18hg/E0R9ZRX7zkOYRtuE0j3fjw",
+  "Created": "2025-07-25T07:17:08.1546303Z",
+  "Updated": "2025-07-25T07:17:08.1546303Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

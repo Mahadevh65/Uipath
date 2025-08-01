@@ -1,0 +1,13 @@
+﻿{
+  "Name": "1.0.0",
+  "Type": "AppVersion",
+  "Id": "E0R9ZRX7zkOYRtuE0j3fjw",
+  "Reference": "WCOp8dvnREum_90JNx18hg/E0R9ZRX7zkOYRtuE0j3fjw",
+  "ParentRef": "WCOp8dvnREum_90JNx18hg/8Rf04p2tO0yAtCSEwJrFHw",
+  "Created": "2025-07-23T06:41:34.0716157Z",
+  "Updated": "2025-07-23T06:41:34.0716157Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
